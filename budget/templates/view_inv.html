@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+<h1>Investment Portfolio </h1>
+<div class="table-containber">
+        <br/><br/><br/>
+        {{ df_html|safe }}
+</div>
+<br/><br/>
+<a href="{% url 'upd_inv' %}" class="btn btn-primary">Modify Portfolio</a>
+
+{% endblock %}

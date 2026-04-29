@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>Update Investment</h1>
+<form method="POST" action="{% url 'upd_inv' %}">
+  {% csrf_token %}
+  {{ form.as_p }}
+  <br/><br/>
+  <button type="submit" class="btn btn-secondary">
+    Update Investment
+  </button>
+
+
+
+</form>
+        <br/><br/><br/>
+</div>
+
+{% endblock %}

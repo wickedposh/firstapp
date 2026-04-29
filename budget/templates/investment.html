@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<header>Record Investment </header>
+<li><b> {{exp.stock}} - {{exp.amount}}  </b></li>
+
+<form method="POST">
+
+    {% csrf_token %}
+      <br/>
+  <br/>
+    <br/>
+  <br/>
+  <br/>
+    {{ form.as_p }}
+  <button type="submit">Save</button>
+</form>
+<br/><br/>
+<a href="{% url 'view_inv' %}" class="btn btn-primary">Go to Portfolio</a>
+
+{% endblock %}

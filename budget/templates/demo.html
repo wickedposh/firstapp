@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>{{ name }}</h1>
+<h2>{{ age }}</h2>
+<h3>{{ skill }}</h3>
+
+{% if skills|length > 3 %}
+  <p>{{ name }} has a lot of skills. </p>
+{% endif %}
+
+{% endblock %}

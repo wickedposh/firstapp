@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block content %}
+{% for exp in expenditure %}
+  <li><b>{{exp.category}} - {{exp.detail}} - {{exp.amount}}  </b>
+ (Done: {{exp.date}}) (Owned by : {{exp.owner.name}}){% endfor %}</li>
+<center>
+<form method="POST">
+    {% csrf_token %}
+      <br/>
+  <br/>
+    <br/>
+  <br/>
+  <br/>
+        {{ form.as_p }}
+    <br/><br/>
+  <button type="submit">Save</button>
+</form>
+    </center>
+<br/><br/>
+<a href="{% url 'view_exp' %}" class="btn btn-primary">Go to BudgetBook</a>
+
+{% endblock %}

@@ -1,0 +1,19 @@
+{{% extends 'base.html' %}
+{% block content %}
+
+<header>Modify Portfolio</header>
+
+<form method="POST">
+
+    {% csrf_token %}
+      <br/>
+      <br/>
+      <br/>
+      <br/>
+      <br/>
+  {{ form.as_p }}
+  <button type="submit">Save</button>
+</form>
+<br/><br/>
+
+{% endblock %}
